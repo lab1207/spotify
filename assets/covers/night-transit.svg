@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Night Transit cover">
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15142e"/>
+      <stop offset=".55" stop-color="#2a225c"/>
+      <stop offset="1" stop-color="#0b0b18"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff8a5c" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ff8a5c"/>
+      <stop offset="1" stop-color="#ffd166" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#n)"/>
+  <g opacity=".45" stroke="#8f9cff" stroke-width="1">
+    <path d="M-20 500 620 80"/><path d="M-20 540 620 120"/><path d="M-20 580 620 160"/>
+    <path d="M-20 420 620 0"/><path d="M-20 380 620 -40"/>
+  </g>
+  <circle cx="300" cy="300" r="148" fill="none" stroke="#f6f8ee" stroke-width="1.5" opacity=".35"/>
+  <circle cx="300" cy="300" r="112" fill="#ff8a5c" opacity=".1"/>
+  <path d="M152 300 H448" stroke="url(#line)" stroke-width="5"/>
+  <circle cx="300" cy="300" r="30" fill="#ff8a5c"/>
+  <circle cx="300" cy="300" r="10" fill="#15142e"/>
+  <g fill="#f6f8ee" opacity=".8">
+    <circle cx="120" cy="120" r="2"/><circle cx="470" cy="160" r="2"/><circle cx="500" cy="430" r="2"/>
+    <circle cx="160" cy="470" r="2"/><circle cx="390" cy="510" r="1.5"/>
+  </g>
+</svg>

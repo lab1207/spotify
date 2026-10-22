@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Paper Sun cover">
+  <defs>
+    <linearGradient id="p" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#f3d9b1"/>
+      <stop offset=".55" stop-color="#e9b68c"/>
+      <stop offset="1" stop-color="#c97257"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff3c4"/>
+      <stop offset=".7" stop-color="#e85d3d"/>
+      <stop offset="1" stop-color="#b73a2d"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#p)"/>
+  <circle cx="300" cy="245" r="150" fill="url(#sun)"/>
+  <g fill="none" stroke="#5b2b23" stroke-width="2" opacity=".5">
+    <path d="M0 400 Q100 360 200 400 T400 400 T600 400"/>
+    <path d="M0 440 Q100 400 200 440 T400 440 T600 440"/>
+    <path d="M0 480 Q100 440 200 480 T400 480 T600 480"/>
+    <path d="M0 520 Q100 480 200 520 T400 520 T600 520"/>
+    <path d="M0 560 Q100 520 200 560 T400 560 T600 560"/>
+  </g>
+  <path d="M0 600 V470 Q150 400 300 470 T600 470 V600Z" fill="#7b3428" opacity=".35"/>
+  <circle cx="300" cy="245" r="185" fill="none" stroke="#fff3c4" stroke-width="1.5" opacity=".45"/>
+</svg>
